@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Qual é o nome do cowboy protagonista do filme Toy Story?",
+    "options": ["Woody", "Buzz", "Rex", "Hamm"],
+    "answer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Qual é o nome do astronauta que se torna o melhor amigo de Woody?",
+    "options": ["Woody", "Buzz Lightyear", "Rex", "Slinky"],
+    "answer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Qual é o nome do dono dos brinquedos?",
+    "options": ["Tom", "Andy", "John", "Mike"],
+    "answer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Qual é o nome do cachorro de mola do filme?",
+    "options": ["Rex", "Hamm", "Slinky", "Scud"],
+    "answer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Qual é o nome do porquinho cofrinho?",
+    "options": ["Rex", "Hamm", "Slinky", "Buzz"],
+    "answer": "B"
+  },
+  {
+    "id": 6,
+    "question": "Qual é o nome do dinossauro medroso?",
+    "options": ["Spike", "Rex", "Dino", "Barney"],
+    "answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Qual é o nome da pastora de ovelhas?",
+    "options": ["Betty", "Bo Peep", "Sally", "Mary"],
+    "answer": "B"
+  },
+  {
+    "id": 8,
+    "question": "Qual é o nome do Sr. Cabeça de Batata em inglês?",
+    "options": ["Mr. Head", "Potato Man", "Mr. Potato Head", "Head Potato"],
+    "answer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Qual é o nome do vizinho malvado que destrói brinquedos?",
+    "options": ["Billy", "Sid", "Johnny", "Tommy"],
+    "answer": "B"
+  },
+  {
+    "id": 10,
+    "question": "Qual é a frase famosa que Buzz Lightyear diz?",
+    "options": ["Para o espaço", "Ao infinito e além", "Vamos voar", "Rumo às estrelas"],
+    "answer": "B"
+  },
+  {
+    "id": 11,
+    "question": "Qual é o nome do cãozinho do Sid?",
+    "options": ["Rex", "Spot", "Scud", "Buddy"],
+    "answer": "C"
+  },
+  {
+    "id": 12,
+    "question": "Qual é o tipo de brinquedo que é o Slinky?",
+    "options": ["Gato", "Cachorro", "Cobra", "Rato"],
+    "answer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Qual é o restaurante de fast-food que aparece no filme?",
+    "options": ["Burger King", "McDonald's", "Pizza Planet", "Pizza Hut"],
+    "answer": "C"
+  },
+  {
+    "id": 14,
+    "question": "Qual é a cor predominante na roupa do Woody?",
+    "options": ["Amarelo", "Vermelho", "Azul", "Verde"],
+    "answer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Qual é a cor do traje espacial do Buzz?",
+    "options": ["Azul e vermelho", "Branco e verde", "Preto e amarelo", "Cinza e roxo"],
+    "answer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Qual é o brinquedo que tem o corpo de batata?",
+    "options": ["Sr. Cabeça de Batata", "Rex", "Hamm", "Slinky"],
+    "answer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Qual é a profissão do Woody?",
+    "options": ["Cowboy", "Xerife", "Fazendeiro", "Vaqueiro"],
+    "answer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Qual é o nome da irmã do Andy?",
+    "options": ["Sarah", "Molly", "Emily", "Jessica"],
+    "answer": "B"
+  },
+  {
+    "id": 19,
+    "question": "Qual é o principal sentimento de Woody em relação ao Buzz no início?",
+    "options": ["Amizade", "Ciúmes", "Raiva", "Admiração"],
+    "answer": "B"
+  },
+  {
+    "id": 20,
+    "question": "Qual é o veículo espacial do Buzz Lightyear?",
+    "options": ["Foguete", "Nave espacial", "Ônibus espacial", "Cápsula"],
+    "answer": "B"
+  },
+  {
+    "id": 21,
+    "question": "Qual é o tipo de animal que é o Rex?",
+    "options": ["Dragão", "Lagarto", "Dinossauro", "Crocodilo"],
+    "answer": "C"
+  },
+  {
+    "id": 22,
+    "question": "Qual é a cor do Rex?",
+    "options": ["Azul", "Verde", "Vermelho", "Amarelo"],
+    "answer": "B"
+  },
+  {
+    "id": 23,
+    "question": "Qual é o nome da mãe do Andy?",
+    "options": ["Sra. Smith", "Sra. Davis", "Sra. Johnson", "Sra. Brown"],
+    "answer": "B"
+  },
+  {
+    "id": 24,
+    "question": "Qual é o estúdio que produziu Toy Story?",
+    "options": ["Disney", "Pixar", "DreamWorks", "Warner"],
+    "answer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Em que ano foi lançado o primeiro Toy Story?",
+    "options": ["1993", "1994", "1995", "1996"],
+    "answer": "C"
+  },
+  {
+    "id": 26,
+    "question": "Qual é o nome do jogo de arcade da Pizza Planet?",
+    "options": ["Pinball", "Garra", "Corrida", "Tiro"],
+    "answer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Qual é o destino da família de Andy no final do filme?",
+    "options": ["Escola nova", "Nova casa", "Parque", "Shopping"],
+    "answer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Qual é o nome dos alienígenas verdes?",
+    "options": ["Marcianos", "Aliens", "ETs", "Extraterrestres"],
+    "answer": "B"
+  },
+  {
+    "id": 29,
+    "question": "Quantos olhos tem cada alien?",
+    "options": ["Um", "Dois", "Três", "Quatro"],
+    "answer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Qual é o som que o Woody faz quando você puxa a corda?",
+    "options": ["Tem uma cobra na minha bota", "Yee-haw", "Olá parceiro", "Vamos cavalgar"],
+    "answer": "A"
+  }
+]

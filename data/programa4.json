@@ -1,0 +1,182 @@
+[
+  {
+    "id": 91,
+    "question": "CAUBÓI",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Dirige aviões"],
+    "answer": "C"
+  },
+  {
+    "id": 92,
+    "question": "ASTRONAUTA",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Dirige aviões"],
+    "answer": "D"
+  },
+  {
+    "id": 93,
+    "question": "MECÂNICO",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Conserta carros"],
+    "answer": "D"
+  },
+  {
+    "id": 94,
+    "question": "MÉDICO",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Dirige aviões"],
+    "answer": "B"
+  },
+  {
+    "id": 95,
+    "question": "PILOTO",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Dirige aviões"],
+    "answer": "D"
+  },
+  {
+    "id": 96,
+    "question": "COZINHEIRO",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Dirige aviões"],
+    "answer": "A"
+  },
+  {
+    "id": 97,
+    "question": "O soldadinho levanta o braço ...",
+    "options": ["esquerdo", "roxo", "direito", "enfaixado"],
+    "answer": "C"
+  },
+  {
+    "id": 98,
+    "question": "Woody está ... da cama.",
+    "options": ["em cima", "debaixo", "na frente", "caindo"],
+    "answer": "C"
+  },
+  {
+    "id": 99,
+    "question": "A tenda está ... de Beth.",
+    "options": ["depois", "dentro", "atrás", "longe"],
+    "answer": "C"
+  },
+  {
+    "id": 100,
+    "question": "Na cama de Andy há dois ...",
+    "options": ["aviões", "tomates", "camelos", "travesseiros"],
+    "answer": "D"
+  },
+  {
+    "id": 101,
+    "question": "Buzz está todo ...",
+    "options": ["contente", "zangado", "faminto", "molhado"],
+    "answer": "A"
+  },
+  {
+    "id": 102,
+    "question": "Aqui vai o astronauta Buzz Lightyear voando em direção às galáxias! Quantos foguetes aparecem na figura?",
+    "options": ["9", "5", "12", "7"],
+    "answer": "D"
+  },
+  {
+    "id": 103,
+    "question": "Quantos planetas têm anéis?",
+    "options": ["7", "8", "6", "4"],
+    "answer": "D"
+  },
+  {
+    "id": 104,
+    "question": "O que aparece mais vezes?",
+    "options": ["flor", "foguete", "lua", "estrela"],
+    "answer": "D"
+  },
+  {
+    "id": 105,
+    "question": "Os cometas têm ...",
+    "options": ["caudas", "anéis", "satélites", "asas"],
+    "answer": "A"
+  },
+  {
+    "id": 106,
+    "question": "Quantos cometas você consegue ver?",
+    "options": ["10", "6", "15", "37"],
+    "answer": "B"
+  },
+  {
+    "id": 107,
+    "question": "E quantos astronautas?",
+    "options": ["7", "nenhum", "1", "vários"],
+    "answer": "C"
+  },
+  {
+    "id": 108,
+    "question": "Como se chama esta forma?",
+    "options": ["triângulo", "círculo", "quadrado", "pentágono"],
+    "answer": "C"
+  },
+  {
+    "id": 109,
+    "question": "Esta planta é um ...",
+    "options": ["pepino", "pinheiro", "molusco", "cacto"],
+    "answer": "D"
+  },
+  {
+    "id": 110,
+    "question": "A caveira no desenho é de ...",
+    "options": ["tubarão", "leão", "cobra", "boi"],
+    "answer": "D"
+  },
+  {
+    "id": 111,
+    "question": "Isto é uma ...",
+    "options": ["lanterna", "cesta", "cerca", "âncora"],
+    "answer": "D"
+  },
+  {
+    "id": 112,
+    "question": "O laço do caubói é feito de ...",
+    "options": ["arame", "açúcar", "corda", "plástico"],
+    "answer": "C"
+  },
+  {
+    "id": 113,
+    "question": "Quantos cavalos há em cada linha vertical?",
+    "options": ["9", "3", "12", "4"],
+    "answer": "B"
+  },
+  {
+    "id": 114,
+    "question": "Buzz pensa que é um ... de verdade.",
+    "options": ["eletricista", "jardineiro", "lenhador", "astronauta"],
+    "answer": "D"
+  },
+  {
+    "id": 115,
+    "question": "Mas ele é apenas um ... de ação.",
+    "options": ["boneco", "pimentão", "relógio", "suspiro"],
+    "answer": "A"
+  },
+  {
+    "id": 116,
+    "question": "O ... comanda os soldadinhos verdes.",
+    "options": ["Sargento", "Pateta", "Mágico", "Pluto"],
+    "answer": "A"
+  },
+  {
+    "id": 117,
+    "question": "Woody é um caubói de ...",
+    "options": ["sorvete", "verdade", "madeira", "massinha"],
+    "answer": "C"
+  },
+  {
+    "id": 118,
+    "question": "Beth é a boneca do ... de Molly.",
+    "options": ["estojo", "piano", "travesseiro", "abajur"],
+    "answer": "C"
+  },
+  {
+    "id": 119,
+    "question": "Os brinquedos vivem no quarto de ...",
+    "options": ["Woody", "Andy", "Porquinho", "Slinky"],
+    "answer": "B"
+  },
+  {
+    "id": 120,
+    "question": "Astronautas de verdade viajam em ...",
+    "options": ["trens", "naves", "bandos", "navios"],
+    "answer": "B"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 61,
+    "question": "Utilizando tecnologia de computadores, em 1988, o filme ... combinou atores de verdade com desenho animado.",
+    "options": ["Cinderela", "A Pequena Sereia", "O Rei Leão", "Uma Cilada para Roger Rabbit"],
+    "answer": "D"
+  },
+  {
+    "id": 62,
+    "question": "Os répteis gigantes de ... também foram criados em computadores.",
+    "options": ["Robin Hood", "Branca de Neve", "Aladdin", "O Parque dos Dinossauros"],
+    "answer": "D"
+  },
+  {
+    "id": 63,
+    "question": "Se você gosta de brincar no computador, já deve saber o nome desta parte (3):",
+    "options": ["celular", "televisor", "grill", "monitor"],
+    "answer": "D"
+  },
+  {
+    "id": 64,
+    "question": "Se você gosta de brincar no computador, já deve saber o nome desta parte (1):",
+    "options": ["teclado", "tablado", "memória", "impressora"],
+    "answer": "A"
+  },
+  {
+    "id": 65,
+    "question": "Se você gosta de brincar no computador, já deve saber o nome desta parte (2):",
+    "options": ["fax", "chip", "mouse", "byte"],
+    "answer": "C"
+  },
+  {
+    "id": 66,
+    "question": "Se você gosta de brincar no computador, já deve saber o nome desta parte (4):",
+    "options": ["CD ROM", "minipizza", "cassete", "vídeo"],
+    "answer": "A"
+  },
+  {
+    "id": 67,
+    "question": "Este micro é um ...",
+    "options": ["multimídia", "notebook", "septimum", "minisystem"],
+    "answer": "A"
+  },
+  {
+    "id": 68,
+    "question": "Em primeiro lugar, os artistas fazem desenhos das principais cenas do filme, que irão compor o storyboard.",
+    "options": ["A", "B", "C", "D"],
+    "answer": "A"
+  },
+  {
+    "id": 69,
+    "question": "O storyboard é montado com as cenas na ordem certa, junto com as falas dos personagens.",
+    "options": ["J", "A", "F", "C"],
+    "answer": "A"
+  },
+  {
+    "id": 70,
+    "question": "Quando as cenas e os diálogos estão na ordem, o diretor de arte escolhe a luz e o colorido de cada cena.",
+    "options": ["A", "H", "E", "F"],
+    "answer": "A"
+  },
+  {
+    "id": 71,
+    "question": "Na quarta etapa, o computador cria modelos tridimensionais dos personagens e dos objetos.",
+    "options": ["I", "D", "B", "G"],
+    "answer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Com os modelos prontos, o departamento de layout define os 'movimentos de câmera' — não com câmeras de verdade, mas no computador.",
+    "options": ["B", "C", "H", "I"],
+    "answer": "A"
+  },
+  {
+    "id": 73,
+    "question": "Em seguida, os micreiros 'animam' os personagens: eles indicam onde começa e termina cada movimento, e o computador preenche o caminho.",
+    "options": ["G", "A", "D", "H"],
+    "answer": "A"
+  },
+  {
+    "id": 74,
+    "question": "As cenas já animadas passam então pelos 'shaders'. Shaders (sombreadores) são programas que definem como vão ser as superfícies: tecido, madeira, metal, pele, etc.",
+    "options": ["B", "I", "A", "D"],
+    "answer": "A"
+  },
+  {
+    "id": 75,
+    "question": "Depois de trabalhada nos shaders, cada cena é iluminada. Só que em vez da luz do sol e dos refletores, é tudo controlado pelo computador!",
+    "options": ["A", "J", "E", "H"],
+    "answer": "A"
+  },
+  {
+    "id": 76,
+    "question": "Esta etapa é a que demora mais: chama-se 'renderização', e é a criação do colorido e dos detalhes das imagens.",
+    "options": ["D", "F", "B", "H"],
+    "answer": "A"
+  },
+  {
+    "id": 77,
+    "question": "A etapa final do processo é a gravação de todas as imagens em filme.",
+    "options": ["J", "C", "E", "A"],
+    "answer": "A"
+  },
+  {
+    "id": 78,
+    "question": "Quebra-cabeça: peça correspondente ao espaço 78",
+    "options": ["A", "B", "C", "D"],
+    "answer": "A"
+  },
+  {
+    "id": 79,
+    "question": "Quebra-cabeça: peça correspondente ao espaço 79",
+    "options": ["D", "F", "A", "C"],
+    "answer": "A"
+  },
+  {
+    "id": 80,
+    "question": "Quebra-cabeça: peça correspondente ao espaço 80",
+    "options": ["A", "E", "B", "D"],
+    "answer": "A"
+  },
+  {
+    "id": 81,
+    "question": "Quebra-cabeça: peça correspondente ao espaço 81",
+    "options": ["C", "F", "A", "D"],
+    "answer": "A"
+  },
+  {
+    "id": 82,
+    "question": "Quebra-cabeça: peça correspondente ao espaço 82",
+    "options": ["F", "B", "A", "E"],
+    "answer": "A"
+  },
+  {
+    "id": 83,
+    "question": "Quebra-cabeça: peça correspondente ao espaço 83",
+    "options": ["E", "A", "F", "C"],
+    "answer": "A"
+  },
+  {
+    "id": 84,
+    "question": "Toy Story vai ... na Internet.",
+    "options": ["subir", "fechar", "dançar", "estrear"],
+    "answer": "D"
+  },
+  {
+    "id": 85,
+    "question": "A Internet é uma grande rede de ...",
+    "options": ["Cybernet", "Internet", "Network", "Toynet"],
+    "answer": "B"
+  },
+  {
+    "id": 86,
+    "question": "Você pode visitar o ... da Disney na Internet.",
+    "options": ["correio", "endereço", "carteiro", "selo"],
+    "answer": "B"
+  },
+  {
+    "id": 87,
+    "question": "E lá você vai encontrar ...",
+    "options": ["pedras", "balas", "sombras", "informações"],
+    "answer": "D"
+  },
+  {
+    "id": 88,
+    "question": "Também encontra ... sobre Toy Story.",
+    "options": ["pipocas", "saudades", "curiosidades", "abobrinhas"],
+    "answer": "C"
+  },
+  {
+    "id": 89,
+    "question": "Para acessar, você precisa de um computador ligado à ...",
+    "options": ["casa", "piscina", "rede", "igreja"],
+    "answer": "C"
+  },
+  {
+    "id": 90,
+    "question": "Você pode ... pela Internet.",
+    "options": ["pescar", "mergulhar", "navegar", "chorar"],
+    "answer": "C"
+  }
+]

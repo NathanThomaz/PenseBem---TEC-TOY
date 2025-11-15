@@ -1,0 +1,182 @@
+[
+  {
+    "id": 121,
+    "question": "Astronautas de verdade viajam em ...",
+    "options": ["trens", "naves", "bandos", "navios"],
+    "answer": "B"
+  },
+  {
+    "id": 122,
+    "question": "Eles usam trajes que ...",
+    "options": ["de balé", "a rigor", "roxos", "espaciais"],
+    "answer": "D"
+  },
+  {
+    "id": 123,
+    "question": "'Traje' é o mesmo que ...",
+    "options": ["rato", "jato", "trapo", "roupa"],
+    "answer": "D"
+  },
+  {
+    "id": 124,
+    "question": "O ... faz parte da roupa espacial.",
+    "options": ["pastel", "capacete", "asteróide", "travesseiro"],
+    "answer": "B"
+  },
+  {
+    "id": 125,
+    "question": "Eles também usam um tanque de ...",
+    "options": ["água", "oxigênio", "lavar roupa", "guerra"],
+    "answer": "B"
+  },
+  {
+    "id": 126,
+    "question": "Com ele, podem ... no espaço.",
+    "options": ["falar", "beber", "sorrir", "respirar"],
+    "answer": "D"
+  },
+  {
+    "id": 127,
+    "question": "Buzz acha que um astronauta de ...",
+    "options": ["verdade", "mentira", "falso", "pergunta"],
+    "answer": "A"
+  },
+  {
+    "id": 128,
+    "question": "Os dinossauros de verdade viveram há ... de anos.",
+    "options": ["centenas", "milhões", "um par", "dezenas"],
+    "answer": "B"
+  },
+  {
+    "id": 129,
+    "question": "A palavra 'dinossauro' vem do grego e quer dizer ...",
+    "options": ["crustáceo minúsculo", "inseto gigante", "molusco dourado", "lagarto terrível"],
+    "answer": "D"
+  },
+  {
+    "id": 130,
+    "question": "Alguns dinossauros eram ...",
+    "options": ["ferozes", "salgados", "voadores", "mamíferos"],
+    "answer": "A"
+  },
+  {
+    "id": 131,
+    "question": "Os dinossauros eram ... gigantescos.",
+    "options": ["aves", "répteis", "moluscos", "mosquitos"],
+    "answer": "B"
+  },
+  {
+    "id": 132,
+    "question": "Eles se reproduziam por meio de ...",
+    "options": ["sementes", "xerox", "ovos", "fotossíntese"],
+    "answer": "C"
+  },
+  {
+    "id": 133,
+    "question": "Alguns dinossauros comiam carne: eram ...",
+    "options": ["metaleiros", "adolescentes", "carnívoros", "surfistas"],
+    "answer": "C"
+  },
+  {
+    "id": 134,
+    "question": "Rex é um ...",
+    "options": ["elefante", "tigre", "lobo", "tubarão"],
+    "answer": "B"
+  },
+  {
+    "id": 135,
+    "question": "Rex não é carnívoro: que ...",
+    "options": ["verdossauro", "tiranossauro", "sapossauro", "democratossauro"],
+    "answer": "B"
+  },
+  {
+    "id": 136,
+    "question": "Seu corpo é coberto de ...",
+    "options": ["asas", "penas", "pêlos", "escamas"],
+    "answer": "D"
+  },
+  {
+    "id": 137,
+    "question": "Rex tem uma ... comprida.",
+    "options": ["orelha", "antena", "chifre", "cauda"],
+    "answer": "D"
+  },
+  {
+    "id": 138,
+    "question": "Sua boca tem ... afiados.",
+    "options": ["dedos", "patas", "dentes", "nozes"],
+    "answer": "C"
+  },
+  {
+    "id": 139,
+    "question": "Hoje em dia os dinossauros estão ...",
+    "options": ["viajando", "filmando", "contentes", "extintos"],
+    "answer": "D"
+  },
+  {
+    "id": 140,
+    "question": "Complete o diagrama: personagem 140",
+    "options": ["Tim", "Sid", "Rex", "Roy"],
+    "answer": "B"
+  },
+  {
+    "id": 141,
+    "question": "Complete o diagrama: personagem 141",
+    "options": ["Soldado", "Snoopy", "Bidu", "Dinky"],
+    "answer": "A"
+  },
+  {
+    "id": 142,
+    "question": "Complete o diagrama: personagem 142",
+    "options": ["Soldado", "Snoopy", "Bidu", "Dinky"],
+    "answer": "D"
+  },
+  {
+    "id": 143,
+    "question": "Complete o diagrama: personagem 143",
+    "options": ["Buck", "Woody", "Blizz", "Wonder"],
+    "answer": "B"
+  },
+  {
+    "id": 144,
+    "question": "Complete o diagrama: personagem 144",
+    "options": ["Buck", "Woody", "Blizz", "Wonder"],
+    "answer": "A"
+  },
+  {
+    "id": 145,
+    "question": "Complete o diagrama: título 145",
+    "options": ["Tom Toy", "Tec Toy", "Toy Story", "Tom Boy"],
+    "answer": "C"
+  },
+  {
+    "id": 146,
+    "question": "Complete o diagrama: personagem 146",
+    "options": ["Tom Toy", "Tec Toy", "Toy Story", "Tom Boy"],
+    "answer": "B"
+  },
+  {
+    "id": 147,
+    "question": "Ligue cada personagem: A pastora",
+    "options": ["nave espacial", "moedas", "mola", "cajado"],
+    "answer": "D"
+  },
+  {
+    "id": 148,
+    "question": "Ligue cada personagem: Buzz",
+    "options": ["nave espacial", "moedas", "mola", "cajado"],
+    "answer": "A"
+  },
+  {
+    "id": 149,
+    "question": "Ligue cada personagem: Porquinho",
+    "options": ["nave espacial", "moedas", "mola", "cajado"],
+    "answer": "B"
+  },
+  {
+    "id": 150,
+    "question": "Ligue cada personagem: Slinky",
+    "options": ["nave espacial", "moedas", "mola", "cajado"],
+    "answer": "C"
+  }
+]

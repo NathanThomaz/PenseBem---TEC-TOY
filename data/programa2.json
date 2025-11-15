@@ -1,0 +1,182 @@
+[
+  {
+    "id": 31,
+    "question": "No primeiro desenho, o boneco está com o braço ...",
+    "options": ["abaixado", "verde", "quente", "encolhido"],
+    "answer": "A"
+  },
+  {
+    "id": 32,
+    "question": "No segundo desenho, o braço do boneco está um pouco mais para ...",
+    "options": ["o sul", "cima", "baixo", "a esquerda"],
+    "answer": "B"
+  },
+  {
+    "id": 33,
+    "question": "Cada desenho é um pouquinho ... do desenho anterior.",
+    "options": ["igual", "maior", "diferente", "menor"],
+    "answer": "C"
+  },
+  {
+    "id": 34,
+    "question": "O braço do boneco vai ... cada vez mais.",
+    "options": ["falando", "subindo", "dormindo", "pesando"],
+    "answer": "B"
+  },
+  {
+    "id": 35,
+    "question": "Uma ... especial filma todos os desenhos.",
+    "options": ["sanfona", "geladeira", "guitarra", "câmera"],
+    "answer": "D"
+  },
+  {
+    "id": 36,
+    "question": "Quando o filme é projetado, o braço do boneco parece estar em ...",
+    "options": ["casa", "férias", "amarelo", "movimento"],
+    "answer": "D"
+  },
+  {
+    "id": 37,
+    "question": "Primeiro, o roteirista escreve o ... do filme.",
+    "options": ["cenário", "colorido", "roteiro", "tapete"],
+    "answer": "C"
+  },
+  {
+    "id": 38,
+    "question": "O desenhista faz o storyboard, que é o desenho do roteiro dividido em ...",
+    "options": ["fatias", "planos", "pedaços", "números"],
+    "answer": "B"
+  },
+  {
+    "id": 39,
+    "question": "A figura mostra o diretor e o roteirista diante do ...",
+    "options": ["portão", "quadro negro", "shopping", "storyboard"],
+    "answer": "D"
+  },
+  {
+    "id": 40,
+    "question": "Agora, o desenhista faz o ..., definindo os movimentos de câmera, cortes e posição dos personagens.",
+    "options": ["layout", "almoço", "sanduíche", "exercício"],
+    "answer": "A"
+  },
+  {
+    "id": 41,
+    "question": "O desenhista faz os cenários e escolhe as ...",
+    "options": ["frutas", "cores", "balas", "piadas"],
+    "answer": "B"
+  },
+  {
+    "id": 42,
+    "question": "Os cenários vão ficar no fundo, ... dos personagens.",
+    "options": ["atrás", "em cima", "depois", "na frente"],
+    "answer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Os animadores criam os movimentos dos personagens, fazendo 24 desenhos para cada ... de filme.",
+    "options": ["minuto", "segundo", "hora", "semana"],
+    "answer": "B"
+  },
+  {
+    "id": 44,
+    "question": "Os desenhos são feitos em acetato transparente e ... com tinta guache por trás.",
+    "options": ["filmados", "lavados", "marcados", "coloridos"],
+    "answer": "D"
+  },
+  {
+    "id": 45,
+    "question": "Depois de prontos, os desenhos são ... com uma câmera especial.",
+    "options": ["filmados", "divididos", "enrolados", "polidos"],
+    "answer": "A"
+  },
+  {
+    "id": 46,
+    "question": "O filme é montado na ... certa, de acordo com o roteiro.",
+    "options": ["ordem", "semana", "medida", "hora"],
+    "answer": "A"
+  },
+  {
+    "id": 47,
+    "question": "O técnico de som junta as pistas de música, de diálogos e de ruídos, formando a ... sonora.",
+    "options": ["trilha", "pizza", "pilha", "pasta"],
+    "answer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Já com a banda sonora, o filme é levado ao ... para ser revelado.",
+    "options": ["hospital", "laboratório", "dentista", "táxi"],
+    "answer": "B"
+  },
+  {
+    "id": 49,
+    "question": "São tiradas várias cópias do filme, para ... nos cinemas.",
+    "options": ["mergulhar", "cozinhar", "projetar", "dizer"],
+    "answer": "C"
+  },
+  {
+    "id": 50,
+    "question": "O camundongo ... foi criado por Walt Disney em 1926.",
+    "options": ["Mickey", "Donald", "Pateta", "Pluto"],
+    "answer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Nessa época, o cinema era ...",
+    "options": ["mudo", "apagado", "cego", "surdo"],
+    "answer": "A"
+  },
+  {
+    "id": 52,
+    "question": "Foi só em 1927 que surgiram os filmes ...",
+    "options": ["duplos", "falados", "antigos", "inteiros"],
+    "answer": "B"
+  },
+  {
+    "id": 53,
+    "question": "Os filmes antigos eram em ...",
+    "options": ["preto e branco", "queijo e presunto", "laser e vídeo", "verde e rosa"],
+    "answer": "A"
+  },
+  {
+    "id": 54,
+    "question": "Mas tudo mudou quando foram inventados os filmes ...",
+    "options": ["solúveis", "dupla face", "coreanos", "coloridos"],
+    "answer": "D"
+  },
+  {
+    "id": 55,
+    "question": "Em 1937, a Disney lançou o primeiro desenho animado de longa metragem: ...",
+    "options": ["Pocahontas", "Branca de Neve", "Peter Pan", "Toy Story"],
+    "answer": "B"
+  },
+  {
+    "id": 56,
+    "question": "E, nos anos 80, a Disney usou pela primeira vez a tecnologia dos ... no desenho animado.",
+    "options": ["celulares", "computadores", "CD ROM", "lápis de cor"],
+    "answer": "B"
+  },
+  {
+    "id": 57,
+    "question": "Feito em 1940, o desenho ... colocou personagens divertidos no ritmo da música clássica.",
+    "options": ["Spartacus", "Heitor", "Fantasia", "Gaspar"],
+    "answer": "C"
+  },
+  {
+    "id": 58,
+    "question": "A Bela e a Fera, de 1991, foi indicado para o ... de melhor filme.",
+    "options": ["Pato Donald", "Mad Max", "Oscar", "William"],
+    "answer": "C"
+  },
+  {
+    "id": 59,
+    "question": "A trilha sonora e a canção de Aladdin foram premiadas com o Oscar e o Globo de ...",
+    "options": ["Vidro", "Cenoura", "Veludo", "Ouro"],
+    "answer": "D"
+  },
+  {
+    "id": 60,
+    "question": "Toy Story é o ... desenho da Disney realizado por computação gráfica.",
+    "options": ["inesperado", "quinto", "primeiro", "outro"],
+    "answer": "C"
+  }
+]

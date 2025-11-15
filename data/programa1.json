@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Para fazer Toy Story, os artistas dos estúdios Disney usaram programas de ...",
+    "options": ["auditório", "rádio", "televisão", "computador"],
+    "answer": "D"
+  },
+  {
+    "id": 2,
+    "question": "Muitos desses programas foram bolados especialmente pela Pixar, uma empresa de ...",
+    "options": ["diversões eletrônicas", "fast food", "computação gráfica", "lavanderias automáticas"],
+    "answer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Todas as imagens de Toy Story foram ... por computador.",
+    "options": ["zeradas", "geradas", "viradas", "gemadas"],
+    "answer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Isto quer dizer que o computador recebeu um monte de informações e depois ... as imagens.",
+    "options": ["enganou", "criou", "esqueceu", "perdeu"],
+    "answer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Essas informações são trabalhadas no computador por ... especiais, os programas de animação.",
+    "options": ["popcorn", "blue jeans", "softwares", "hot dogs"],
+    "answer": "C"
+  },
+  {
+    "id": 6,
+    "question": "Para fazer Toy Story, o diretor John Lasseter contou com uma talentosa equipe de mais de cem ...",
+    "options": ["caubóis", "pára-quedistas", "bombeiros", "micreiros"],
+    "answer": "D"
+  },
+  {
+    "id": 7,
+    "question": "Eles são chamados assim porque são verdadeiras feras em seus ...",
+    "options": ["microorganismos", "microondas", "micróbios", "microcomputadores"],
+    "answer": "D"
+  },
+  {
+    "id": 8,
+    "question": "Nos Estados Unidos, a voz de Woody foi dublada por ...",
+    "options": ["Tom Jobim", "Tom Story", "Tom Hanks", "Tom Cavalcante"],
+    "answer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Esse ator já ganhou dois Oscars, um deles pelo filme ...",
+    "options": ["Forrest Gump", "O Quatrilho", "Velocidade Máxima", "ET"],
+    "answer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Para fazer os 77 minutos de Toy Story, foram gastos mais de ... horas nos computadores.",
+    "options": ["800 mil", "24", "100", "57"],
+    "answer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Todas essas horas de computador produziram ...",
+    "options": ["230 pizzas de mussarela", "65 quilômetros por hora", "100 toneladas de chiclete", "600 milhões de bytes"],
+    "answer": "D"
+  },
+  {
+    "id": 12,
+    "question": "O Rei Leão custou 45 milhões de dólares; Toy Story custou 30 milhões. Isso mostra que o uso de computadores ... os custos de produção.",
+    "options": ["aumenta", "engole", "diminui", "inverte"],
+    "answer": "C"
+  },
+  {
+    "id": 13,
+    "question": "O Rei Leão empregou 800 ..., enquanto Toy Story teve uma equipe de apenas 110 pessoas.",
+    "options": ["animais", "desenhistas", "felinos", "domadores"],
+    "answer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (primeiro item)",
+    "options": ["tênis", "lápis", "luva", "lenço"],
+    "answer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (segundo item)",
+    "options": ["colete", "pirulito", "relógio", "rato"],
+    "answer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (terceiro item)",
+    "options": ["pé-de-pato", "torta", "picolé", "botas"],
+    "answer": "D"
+  },
+  {
+    "id": 17,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (quarto item)",
+    "options": ["cinturão", "cadeira", "arpão", "serrote"],
+    "answer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (quinto item)",
+    "options": ["skate", "tesoura", "esporas", "asa"],
+    "answer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (sexto item)",
+    "options": ["estrela", "areia", "peixe", "nuvem"],
+    "answer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Encontre no caça-palavras o nome dos equipamentos de Woody: (sétimo item)",
+    "options": ["gorro", "capacete", "chapéu", "saiote"],
+    "answer": "C"
+  },
+  {
+    "id": 21,
+    "question": "O nome do menino desta história é ...",
+    "options": ["Ted", "Billy", "Andy", "Ricky"],
+    "answer": "C"
+  },
+  {
+    "id": 22,
+    "question": "O que você calça no pé é ...",
+    "options": ["luva", "sapato", "óculos", "gorro"],
+    "answer": "B"
+  },
+  {
+    "id": 23,
+    "question": "A Lua é o satélite da ...",
+    "options": ["Sol", "Vênus", "Marte", "Terra"],
+    "answer": "D"
+  },
+  {
+    "id": 24,
+    "question": "Para saber as horas olhamos o ...",
+    "options": ["relógio", "fogão", "cinema", "tempo"],
+    "answer": "A"
+  },
+  {
+    "id": 25,
+    "question": "As galinhas botam ...",
+    "options": ["penas", "ovos", "coxinhas", "estrelas"],
+    "answer": "B"
+  },
+  {
+    "id": 26,
+    "question": "A gente respira pelo ...",
+    "options": ["nariz", "ouvido", "braço", "pé"],
+    "answer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Depois de hoje vem ...",
+    "options": ["ontem", "amanhã", "chuva", "cachorro"],
+    "answer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Na ponta dos dedos você tem ...",
+    "options": ["dentes", "rodas", "pestanas", "unhas"],
+    "answer": "D"
+  },
+  {
+    "id": 29,
+    "question": "'Brinquedo' em inglês é ...",
+    "options": ["toy", "boy", "red", "day"],
+    "answer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Andy deu uma festa de ...",
+    "options": ["Natal", "Halloween", "aniversário", "carnaval"],
+    "answer": "C"
+  }
+]

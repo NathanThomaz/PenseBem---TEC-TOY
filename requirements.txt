@@ -1,0 +1,16 @@
+# React Native + Expo Dependencies
+# Install with: npm install
+
+# Core dependencies (already in package.json)
+# expo ~54.0.0
+# react ~19.0.0
+# react-native (via Expo)
+# react-dom 19.1.0
+# react-native-web ^0.21.0
+
+# No Python dependencies needed for the React Native app
+# All dependencies are managed via package.json and npm
+
+# To install the project:
+# 1. npm install
+# 2. npm start (or npm run web for browser)

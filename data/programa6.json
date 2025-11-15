@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Para fazer Toy Story, os artistas dos estúdios Disney usaram programas de ...",
+    "options": ["auditório", "rádio", "televisão", "computador"],
+    "answer": "D"
+  },
+  {
+    "id": 2,
+    "question": "Todas as imagens de Toy Story foram ... por computador.",
+    "options": ["zeradas", "geradas", "viradas", "gemadas"],
+    "answer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Para fazer Toy Story, o diretor John Lasseter contou com uma talentosa equipe de mais de cem ...",
+    "options": ["caubóis", "pára-quedistas", "bombeiros", "micreiros"],
+    "answer": "D"
+  },
+  {
+    "id": 4,
+    "question": "Nos Estados Unidos, a voz de Woody foi dublada por ...",
+    "options": ["Tom Jobim", "Tom Story", "Tom Hanks", "Tom Cavalcante"],
+    "answer": "C"
+  },
+  {
+    "id": 5,
+    "question": "O Rei Leão custou 45 milhões de dólares; Toy Story custou 30 milhões. Isso mostra que o uso de computadores ... os custos de produção.",
+    "options": ["aumenta", "engole", "diminui", "inverte"],
+    "answer": "C"
+  },
+  {
+    "id": 6,
+    "question": "O nome do menino desta história é ...",
+    "options": ["Ted", "Billy", "Andy", "Ricky"],
+    "answer": "C"
+  },
+  {
+    "id": 7,
+    "question": "No primeiro desenho, o boneco está com o braço ...",
+    "options": ["abaixado", "verde", "quente", "encolhido"],
+    "answer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Cada desenho é um pouquinho ... do desenho anterior.",
+    "options": ["igual", "maior", "diferente", "menor"],
+    "answer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Quando o filme é projetado, o braço do boneco parece estar em ...",
+    "options": ["casa", "férias", "amarelo", "movimento"],
+    "answer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Primeiro, o roteirista escreve o ... do filme.",
+    "options": ["cenário", "colorido", "roteiro", "tapete"],
+    "answer": "C"
+  },
+  {
+    "id": 11,
+    "question": "Os animadores criam os movimentos dos personagens, fazendo 24 desenhos para cada ... de filme.",
+    "options": ["minuto", "segundo", "hora", "semana"],
+    "answer": "B"
+  },
+  {
+    "id": 12,
+    "question": "O camundongo ... foi criado por Walt Disney em 1926.",
+    "options": ["Mickey", "Donald", "Pateta", "Pluto"],
+    "answer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Utilizando tecnologia de computadores, em 1988, o filme ... combinou atores de verdade com desenho animado.",
+    "options": ["Cinderela", "A Pequena Sereia", "O Rei Leão", "Uma Cilada para Roger Rabbit"],
+    "answer": "D"
+  },
+  {
+    "id": 14,
+    "question": "Os répteis gigantes de ... também foram criados em computadores.",
+    "options": ["Robin Hood", "Branca de Neve", "Aladdin", "O Parque dos Dinossauros"],
+    "answer": "D"
+  },
+  {
+    "id": 15,
+    "question": "Se você gosta de brincar no computador, já deve saber o nome desta parte (3): monitor",
+    "options": ["celular", "televisor", "grill", "monitor"],
+    "answer": "D"
+  },
+  {
+    "id": 16,
+    "question": "Este micro é um ...",
+    "options": ["multimídia", "notebook", "septimum", "minisystem"],
+    "answer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Toy Story vai ... na Internet.",
+    "options": ["subir", "fechar", "dançar", "estrear"],
+    "answer": "D"
+  },
+  {
+    "id": 18,
+    "question": "Você pode ... pela Internet.",
+    "options": ["pescar", "mergulhar", "navegar", "chorar"],
+    "answer": "C"
+  },
+  {
+    "id": 19,
+    "question": "CAUBÓI",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Dirige aviões"],
+    "answer": "C"
+  },
+  {
+    "id": 20,
+    "question": "ASTRONAUTA",
+    "options": ["Prepara comidas", "Cuida dos doentes", "Cuida do gado e doma cavalos", "Explora o espaço"],
+    "answer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Woody está ... da cama.",
+    "options": ["em cima", "debaixo", "na frente", "caindo"],
+    "answer": "C"
+  },
+  {
+    "id": 22,
+    "question": "Na cama de Andy há dois ...",
+    "options": ["aviões", "tomates", "camelos", "travesseiros"],
+    "answer": "D"
+  },
+  {
+    "id": 23,
+    "question": "Woody é um caubói de ...",
+    "options": ["sorvete", "verdade", "madeira", "massinha"],
+    "answer": "C"
+  },
+  {
+    "id": 24,
+    "question": "Os brinquedos vivem no quarto de ...",
+    "options": ["Woody", "Andy", "Porquinho", "Slinky"],
+    "answer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Eles usam trajes que ...",
+    "options": ["de balé", "a rigor", "roxos", "espaciais"],
+    "answer": "D"
+  },
+  {
+    "id": 26,
+    "question": "Com ele, podem ... no espaço.",
+    "options": ["falar", "beber", "sorrir", "respirar"],
+    "answer": "D"
+  },
+  {
+    "id": 27,
+    "question": "Os dinossauros de verdade viveram há ... de anos.",
+    "options": ["centenas", "milhões", "um par", "dezenas"],
+    "answer": "B"
+  },
+  {
+    "id": 28,
+    "question": "A palavra 'dinossauro' vem do grego e quer dizer ...",
+    "options": ["crustáceo minúsculo", "inseto gigante", "molusco dourado", "lagarto terrível"],
+    "answer": "D"
+  },
+  {
+    "id": 29,
+    "question": "Hoje em dia os dinossauros estão ...",
+    "options": ["viajando", "filmando", "contentes", "extintos"],
+    "answer": "D"
+  },
+  {
+    "id": 30,
+    "question": "Ligue cada personagem: Buzz",
+    "options": ["nave espacial", "moedas", "mola", "cajado"],
+    "answer": "A"
+  }
+]
